@@ -7,7 +7,7 @@ A modern, attractive e-commerce UI built with React, Vite, and Tailwind CSS.
 - **Multi-page Navigation**: Home, About, Categories, Deals, and Contact pages
 - **Search Functionality**: Integrated search bar with icon
 - **Filter System**: Category and price range filters
-- **Color Scheme**: White, Crimson Red (#FF0038), and Purple (#4c00a4)
+- **Color Scheme**: Primary (#e7884f), Secondary (#98041f) with gradient effects
 - **Responsive Design**: Mobile-friendly layout using Tailwind CSS
 - **Spacious Image Galleries**: Multiple image display sections on the home page
 
@@ -82,9 +82,9 @@ src/
 
 ## Color Palette
 
-- **Primary**: Crimson Red (#FF0038)
-- **Secondary**: Purple (#4c00a4)
-- **Background**: White and Gray shades
+- **Primary**: #e7884f (Warm Orange)
+- **Secondary**: #98041f (Deep Red)
+- **Gradients**: Multiple gradient combinations for backgrounds and buttons
 
 ## Notes
 

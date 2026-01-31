@@ -7,9 +7,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        crimson: '#FF0038',
-        purple: '#4c00a4',
+        primary: '#e7884f',
+        secondary: '#98041f',
       },
+      transitionDuration: {
+        '500': '0.5s',
+        '1000': '1s',
+      }
     },
   },
   plugins: [],
